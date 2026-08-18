@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta
+    name="description"
+    content="NoticeHub case study by Gurneet Singh, covering the design and development process of a full-stack campus announcement system."
+  >
+  <title>NoticeHub Case Study | Gurneet Singh</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="case-study-page">
+
+  <header>
+    <nav>
+      <a href="index.html" class="logo-link">
+        <img src="images/logo GS.svg" alt="Gurneet Singh logo">
+      </a>
+
+      <a href="index.html#projects" class="back-link">Back to Portfolio</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="case-study-hero">
+      <p>Full-Stack Development</p>
+
+      <h1>NoticeHub</h1>
+
+      <h2>Campus Announcement Management System</h2>
+
+      <p>
+        NoticeHub is a web application designed to provide students with
+        a simple way to view campus announcements while allowing
+        administrators to securely create and manage notices.
+      </p>
+
+      <a
+        href="https://wddm130-project3-gurneet.vercel.app/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        View Live Project
+      </a>
+    </section>
+
+    <section class="case-study-section">
+      <p>Overview</p>
+
+      <h2>Project Brief</h2>
+
+      <p>
+        The goal of NoticeHub was to create a full-stack web application
+        that separates the public user experience from administrative
+        functionality.
+      </p>
+
+      <p>
+        Students can visit the public notice board and quickly find
+        announcements, while an authenticated administrator can manage
+        the content from a separate admin area.
+      </p>
+
+      <div class="case-study-tags">
+        <span>Node.js</span>
+        <span>Express.js</span>
+        <span>EJS</span>
+        <span>MongoDB</span>
+        <span>JavaScript</span>
+      </div>
+    </section>
+
+    <section class="case-study-section">
+      <p>Final Interface</p>
+
+      <h2>Public Notice Board</h2>
+
+      <p>
+        The public interface was designed to keep announcements easy to
+        scan. Each notice displays important information such as its
+        category, priority, title, content and date.
+      </p>
+
+      <img
+        class="case-study-image"
+        src="images/noticehub.png"
+        alt="NoticeHub public campus notice board"
+      >
+    </section>
+
+    <section class="case-study-section">
+      <p>Development Process</p>
+
+      <h2>Planning the Application</h2>
+
+      <p>
+        I started by separating the application into two main areas:
+        a public notice board for students and a protected administration
+        area for managing content.
+      </p>
+
+      <p>
+        The notices are stored in MongoDB and displayed dynamically
+        using Express and EJS. Authentication was added so that only the
+        administrator can access the management features.
+      </p>
+    </section>
+
+    <section class="case-study-section">
+      <p>Administration</p>
+
+      <h2>Managing Notices</h2>
+
+      <p>
+        After logging in, the administrator can view all existing notices
+        from the management dashboard. From this area, notices can be
+        added, edited or deleted.
+      </p>
+
+      <img
+        class="case-study-image"
+        src="images/noticehub-admin.png"
+        alt="NoticeHub administrator manage notices screen"
+      >
+    </section>
+
+    <section class="case-study-section">
+      <p>Content Management</p>
+
+      <h2>Creating a New Notice</h2>
+
+      <p>
+        The Add Notice form allows the administrator to enter the notice
+        title, content, category, priority and expiry information.
+        Validation is used to prevent incomplete or invalid submissions.
+      </p>
+
+      <img
+        class="case-study-image"
+        src="images/noticehub-add.png"
+        alt="NoticeHub add new notice form"
+      >
+    </section>
+
+    <section class="case-study-section">
+      <p>Challenges</p>
+
+      <h2>Problems and Solutions</h2>
+
+      <div class="challenge-grid">
+
+        <article>
+          <h3>Database Connection</h3>
+
+          <p>
+            Connecting the application to MongoDB required configuring
+            the database correctly for both local development and the
+            deployed version of the project.
+          </p>
+        </article>
+
+        <article>
+          <h3>Authentication</h3>
+
+          <p>
+            The administration area needed to remain separate from the
+            public website, so session-based authentication was used to
+            protect the management routes.
+          </p>
+        </article>
+
+        <article>
+          <h3>Form Validation</h3>
+
+          <p>
+            Notice forms needed validation so that incorrect or incomplete
+            information would not be stored in the database.
+          </p>
+        </article>
+
+        <article>
+          <h3>Deployment</h3>
+
+          <p>
+            The final application was deployed to Vercel and tested again
+            after deployment to make sure the database, login and notice
+            management features continued to work correctly.
+          </p>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="case-study-section">
+      <p>Result</p>
+
+      <h2>Final Solution</h2>
+
+      <p>
+        The finished project combines a simple public-facing notice board
+        with a secure content management workflow. Building NoticeHub
+        helped me work with server-side rendering, databases,
+        authentication, validation and deployment as one complete
+        application.
+      </p>
+
+      <div class="case-study-actions">
+        <a
+          href="https://wddm130-project3-gurneet.vercel.app/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Visit NoticeHub
+        </a>
+
+        <a href="index.html#projects">
+          Back to My Work
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Gurneet Singh</p>
+    <p>Web Designer & Developer</p>
+
+    <nav aria-label="Footer navigation">
+      <a href="index.html">Home</a>
+      <a href="index.html#projects">Work</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+
+    <p>&copy; 2026 Gurneet Singh. All rights reserved.</p>
+  </footer>
+
+</body>
+
+</html>
